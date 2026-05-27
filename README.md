@@ -44,4 +44,4 @@ End to end. Fully autonomous. Currently in testing.
 ## Status: Building in public. Testing in private.
 
 📍 Dhaka, Bangladesh
-📧 shormilishimu324@gmail.com
+📧shormi@corepilora.com
